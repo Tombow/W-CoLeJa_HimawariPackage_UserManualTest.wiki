@@ -117,4 +117,4 @@ CCC045|CCC084|CCD016|CCE018|CCE021|CCE027|CCI016|CCK011|CCK022|CCK029|CTB020|CTB
 
 # こまりごと
 githubのwikiは、編集が簡単&可読性が高く設定のコピーもしやすいのですが、コメント機能がないのでなんかいい方法ないものか。流石にQiitaに置くわけにもいかない……
-最悪Formsのお問い合わせフォームを置くしかないか？
+最悪Formsの[お問い合わせフォームへのリンク](https://forms.office.com/r/2GnQmzfaEt)を置くしかないか？
