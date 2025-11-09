@@ -28,25 +28,31 @@
 |w_coreja_202508_no_context_words|◯|表示あり|軽|
 |w_coreja_202508|-|表示なし|重|
 
+<img width="801" height="537" alt="4 2" src="https://github.com/user-attachments/assets/aedec7c1-3828-42aa-8e3a-b2a14e334ab6" />
+
 ## 4.3 検索対象の詳細
 ### 全文
 - 形態論情報を考慮せずに日本語作文を全文検索します。
 - 検索例
-  - 検索例1a : 「今年」で全文検索します。
-  - 検索例1b : 「今年」で全文検索します。その後、前文脈が「は」で終わる場合にマッチします。
+  - 検索例1a : 「今年」で全文検索します。<img width="983" height="742" alt="4 3_1a" src="https://github.com/user-attachments/assets/e2426dfb-daa2-48f1-8ae8-74c4bdc49634" />  
+  - 検索例1b : 「今年」で全文検索します。その後、前文脈が「は」で終わる場合にマッチします。<img width="983" height="742" alt="4 3_1b" src="https://github.com/user-attachments/assets/320576a7-4be3-46db-9c2d-3b2a6b40ea86" />
+
 ### 全文(正規表現)・全文(正規表現、短単位)・全文(正規表現、s)
 - 日本語作文を全文・短単位・文(sタグ、原資料の句点にて機械的に分割)の範囲内で、正規表現検索します。検索結果の「キー」欄には、検索式と一致した部分のみが表示されます。  
   インデックスを用いないため、「全文」よりも検索速度は低下します。
-  - 検索例2a : 短単位に「今」を含む場合にマッチします。
-  - 検索例2b : 短単位の先頭が「今」の場合にマッチします。正規表現「^今」
-  - 検索例2c : 短単位の「今」を含む場合にマッチします(正規表現「^.*今.*」)。2aと異なり「キー」欄には，短単位全体が表示されます。
+  - 検索例2a : 短単位に「今」を含む場合にマッチします。<img width="983" height="742" alt="4 3_2a" src="https://github.com/user-attachments/assets/58e5565f-effc-4d51-ab38-7195a1251976" />  
+  - 検索例2b : 短単位の先頭が「今」の場合にマッチします。正規表現「^今」<img width="983" height="742" alt="4 3_2b" src="https://github.com/user-attachments/assets/871fddec-3674-48d1-af86-32cf30140786" />  
+  - 検索例2c : 短単位の「今」を含む場合にマッチします(正規表現「^.*今.*」)。2aと異なり「キー」欄には，短単位全体が表示されます。<img width="983" height="742" alt="4 3_2c" src="https://github.com/user-attachments/assets/56af2f43-933a-41c8-82ff-1832c5f5e166" />  
+
 ### L1全文・L1全文(正規表現)
 - 母語作文を全文検索します。母語作文には形態論情報は付与されません。
-  - 検索例3a : 「Vlog」で全文検索します。
+  - 検索例3a : 「Vlog」で全文検索します。<img width="983" height="742" alt="4 3_３a" src="https://github.com/user-attachments/assets/b323dfcb-ee0f-4924-be24-4bb0cebea44b" />
+
 ### 語彙素・語彙素読み・品詞(大・中・小・細)分類・原文
 - 当該項目をキーとして部分一致検索をします。文字列の照合には、部分的に正規表現を使うことができます。
-  - 検索例4a : 語彙素に「今」を含む場合にマッチします。
-  - 検索例4b : 語彙素の先頭が「今」の場合にマッチします。正規表現「^今」
+  - 検索例4a : 語彙素に「今」を含む場合にマッチします。<img width="983" height="742" alt="4 3_4a" src="https://github.com/user-attachments/assets/b1417455-2e19-4bdf-a4d3-6388ae4f1f46" />  
+  - 検索例4b : 語彙素の先頭が「今」の場合にマッチします。正規表現「^今」<img width="983" height="742" alt="4 3_4b" src="https://github.com/user-attachments/assets/b18a8888-be29-4572-8df0-bcd3c8ebbdc5" />  
+
 ## 4.4 検索結果
 検索結果には次の情報が含まれます。
 |列名|説明|
@@ -77,20 +83,31 @@
 |語種|漢語・和語・外来語などの語種を記したもの|
 |発音形出現形|同一の語形に対して発音の違いを区別するために、語の発音を片仮名で表記したもの|
 |語彙素ID|語彙素のIDを表記したもの|
-## 4.4 サブコーパスの選択
+## 4.5 サブコーパスの選択
 サブコーパスを選択するには、[コーパス]タブより検索対象となるサブコーパスを追加・除外してください。サブコーパス名は母語(1文字目)・地域(2文字目)で構成されています。
 - 母語　C:中国語 K:韓国語 V:ベトナム語 T:タイ語 E:英語 F:フランス語 S:スロベニア語 J:日本語
 - 地域　C:中国 K:韓国 V:ベトナム T:台湾・タイ G:イギリス F:フランス S:スロベニア U:日本国内の大学
-## 4.5 日本語作文・母語作文の閲覧
+  
+<img width="887" height="265" alt="4 5" src="https://github.com/user-attachments/assets/f704252f-e4e2-4e08-8ab5-d3e4596cf5f6" />
+
+## 4.6 日本語作文・母語作文の閲覧
 検索結果をダブルクリックすると、当該のキーを含んだ日本語作文・母語作文をブラウザにて閲覧できます。
 - 画面上部のタブより同じ協力者の執筆した他の作文の閲覧も可能です。
 - 当該のキーは<span style="color: red; ">赤色</span>で表示されます。
+  
+<img width="1168" height="888" alt="4 6" src="https://github.com/user-attachments/assets/7c2ccedc-505b-4068-88b5-e4bb9b54c65d" />
 
-## 4.6 作文の一覧
+## 4.7 作文の一覧
 作文データの一覧を作成するには、[ツール]⇒[一覧]⇒[作文ID]を実行して下さい。各作文データに付与されている情報を閲覧することができます。ダブルクリックすると当該の作文と母語作文がブラウザに表示されます。
+  
+<img width="1082" height="492" alt="4 7" src="https://github.com/user-attachments/assets/85effede-664d-43f8-afc5-89746dd2ec89" />
+
 # 5. Tips
 ## 5.1 コアデータに絞り込んで検索する
 検索結果からコアデータを絞り込む際には、[フィルタ]タブより「学生ID」「正規表現」を選択し、テキストボックスに以下の値をコピーして検索してください。
+<img width="983" height="263" alt="5 1" src="https://github.com/user-attachments/assets/3aa15b87-f0f5-46c7-9e3e-e1a85d333ef7" />
+
+  
 ### コア5
 ```
 CCC045|CCD016|CCE018|CCI016|CCK029|CTB052|CTB058|CTB067|CTB077|CTB078|FFA004|FFA010|FFA013|FFA016|FFA019|JUA001|JUA016|JUA017|JUA018|JUA025|KKA003|KKA019|KKA026|KKA036|KKA039|TTA003|TTA006|TTA015|TTA016|TTA018|VVA025|VVA059|VVA072|VVA119|VVA162|
@@ -104,9 +121,13 @@ CCC045|CCC084|CCD016|CCE018|CCE021|CCE027|CCI016|CCK011|CCK022|CCK029|CTB020|CTB
 - 例：キー「ブイログ」にて検索後、「後文脈」が「に」・「が」のいずれでも始まらない場合をフィルタ
   - a：正規表現を使って検索→OK  
         「後文脈」、「に|が」、「で始まらない」
+<img width="983" height="742" alt="5 2a" src="https://github.com/user-attachments/assets/4e5b19b6-fd09-4c23-8801-2e903814b06c" />  
+
   - b：別々のブルダウンにて条件を設定→NG  
         「後文脈」、「に」、「で始まらない」と「後文脈」、「が」、「で始まらない」  
         →検索結果に「に」で始まるものが混じる
+<img width="983" height="742" alt="5 2b" src="https://github.com/user-attachments/assets/34b14cb0-9cd1-451d-8fe8-e7e2c810843a" />  
+
   - 「ひまわり」のフィルタ機能で同じ項目について絞り込んだ際、下に記入した条件のみで検索される仕様によります。
 
 ## 5.3 利用の際に参考になるドキュメント
