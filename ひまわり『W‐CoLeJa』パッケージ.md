@@ -117,7 +117,7 @@ CCC045|CCD016|CCE018|CCI016|CCK029|CTB052|CTB058|CTB067|CTB077|CTB078|FFA004|FFA
 CCC045|CCC084|CCD016|CCE018|CCE021|CCE027|CCI016|CCK011|CCK022|CCK029|CTB020|CTB052|CTB053|CTB058|CTB067|CTB068|CTB077|CTB078|CTB083|CTB088|FFA004|FFA010|FFA013|FFA016|FFA019|FFA020|FFA022|FFA035|FFA042|FFA043|JUA001|JUA016|JUA017|JUA018|JUA025|JUA028|JUA035|JUA040|JUA042|JUA044|KKA003|KKA019|KKA022|KKA026|KKA027|KKA032|KKA036|KKA039|KKA044|KKA047|TTA003|TTA006|TTA015|TTA016|TTA018|TTA019|TTA021|VVA025|VVA029|VVA059|VVA066|VVA072|VVA086|VVA119|VVA126|VVA144|VVA162
 ```
 ## 5.2 同じ項目に対してフィルタを行う
-検索結果に対して、同じ項目に対して複数の条件でフィルタを書ける場合、正規表現を使って検索を行います。
+検索結果に対して、同じ項目に対して複数の条件でフィルタをかける場合、正規表現を使って検索を行います。
 - 例：キー「ブイログ」にて検索後、「後文脈」が「に」・「が」のいずれでも始まらない場合をフィルタ
   - a：正規表現を使って検索→OK  
         「後文脈」、「に|が」、「で始まらない」
@@ -128,7 +128,7 @@ CCC045|CCC084|CCD016|CCE018|CCE021|CCE027|CCI016|CCK011|CCK022|CCK029|CTB020|CTB
         →検索結果に「に」で始まるものが混じる
 <img width="983" height="742" alt="5 2b" src="https://github.com/user-attachments/assets/34b14cb0-9cd1-451d-8fe8-e7e2c810843a" />  
 
-  - 「ひまわり」のフィルタ機能で同じ項目について絞り込んだ際、下に記入した条件のみで検索される仕様によります。
+  - 「ひまわり」の仕様ではフィルタ機能で同じ項目について絞り込んだ際、下に記入した条件のみで検索されます。
 
 ## 5.3 利用の際に参考になるドキュメント
 - [『ひまわり』利用者マニュアル](https://csd.ninjal.ac.jp/lrc/?%C1%B4%CA%B8%B8%A1%BA%F7%A5%B7%A5%B9%A5%C6%A5%E0%A1%D8%A4%D2%A4%DE%A4%EF%A4%EA%A1%D9/%CD%F8%CD%D1%BC%D4%A5%DE%A5%CB%A5%E5%A5%A2%A5%EB)：『ひまわり』基本的な用法はこちら。検索の詳しい手順は[４．詳細な条件で検索する](https://csd.ninjal.ac.jp/lrc/?%C1%B4%CA%B8%B8%A1%BA%F7%A5%B7%A5%B9%A5%C6%A5%E0%A1%D8%A4%D2%A4%DE%A4%EF%A4%EA%A1%D9/%CD%F8%CD%D1%BC%D4%A5%DE%A5%CB%A5%E5%A5%A2%A5%EB/1_7/%A3%B4%A1%A5%BE%DC%BA%D9%A4%CA%B8%A1%BA%F7%A4%F2%B9%D4%A4%A6)を参照。
