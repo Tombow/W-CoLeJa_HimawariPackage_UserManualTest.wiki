@@ -25,8 +25,8 @@
 
 |コーパス名|デフォルト|検索キー前後2短単位|動作速度|
 | ---- | ---- | ---- | ---- |
-|w_coreja_202508_no_context_words|◯|表示あり|軽|
-|w_coreja_202508|-|表示なし|重|
+|w_coleja_202508_no_context_words|◯|表示あり|軽|
+|w_coleja_202508|-|表示なし|重|
 
 <img width="801" height="537" alt="4 2" src="https://github.com/user-attachments/assets/aedec7c1-3828-42aa-8e3a-b2a14e334ab6" />
 
