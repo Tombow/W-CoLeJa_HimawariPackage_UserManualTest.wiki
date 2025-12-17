@@ -19,36 +19,31 @@
    起動しない場合は、以下のURLよりご利用のOSでのサードパーティー製アプリの利用方法をご確認ください。  
    参考:[開発元が不明なMacアプリを開く](https://support.apple.com/ja-jp/guide/mac-help/mh40616/15.0/mac/15.0)
 ## 3.2 作文の執筆
-1. 過去の執筆記録の削除  
+### 1. 過去の執筆記録の削除  
 作文をはじめから書く際は必ずこの手順を行ってください。
 「ファイル」→「エディタのリセット」を選択
 <img width="497" height="371" alt="image" src="https://github.com/user-attachments/assets/c4a7487c-fbe2-4fd4-864d-bfb7af484a8f" />  
 執筆途中の作文の続きから書く際には必要ありません。
   
-2. ID・執筆者名・テーマ番号を入力  
+### 2. ID・執筆者名・テーマ番号を入力  
 ID・執筆者名は、必須入力項目となっています。  
 調査に合わせてID・執筆者の識別名(ニックネームなど)を入力してください。  
-テーマ番号は、2桁の半角数字で指定可能です。
+テーマ番号は、2桁の半角数字で指定可能です。  
 <img width="492" height="371" alt="image" src="https://github.com/user-attachments/assets/a6f1ffa7-fc9f-46be-941e-2cfc5d3e209f" />
   
-  
-3. 日本語作文（タイトル・作文）を書く
+### 3. 日本語作文（タイトル・作文）を書く
 <img width="497" height="371" alt="image" src="https://github.com/user-attachments/assets/9ee96650-40ac-4d2a-a9b9-555110da7aee" />
   
-  
-4. 母語作文（タイトル・作文）を書く
+### 4. 母語作文（タイトル・作文）を書く
 <img width="496" height="371" alt="image" src="https://github.com/user-attachments/assets/84b74d91-a1b8-4c71-8e1f-1e8d0378ecdf" />
-  
-
-5. 文字数を確認する(日本語作文のみ)
+ 
+### 5. 文字数を確認する(日本語作文のみ)
 <img width="492" height="371" alt="image" src="https://github.com/user-attachments/assets/d3b40d9a-1cb6-4a22-b2dd-0a78750ce40f" />
   
-
-6. 執筆が終わったら「保存」ボタンを選択する
+### 6. 執筆が終わったら「保存」ボタンを選択する
 <img width="492" height="371" alt="image" src="https://github.com/user-attachments/assets/6076ddf0-e297-4310-b810-faa727895c6f" />
   
-
-7. ファイル名・保存場所を確認し「OK」ボタンを選択  
+### 7. ファイル名・保存場所を確認し「OK」ボタンを選択  
 <img width="342" height="123" alt="image" src="https://github.com/user-attachments/assets/d7b0bde1-e96b-4ce0-b4dd-b130b7178eb5" />
 
    - Windowsの場合  
